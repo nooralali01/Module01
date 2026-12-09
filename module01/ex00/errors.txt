@@ -1,0 +1,36 @@
+**MISTAKE 1**
+
+- What the AI says: 
+"If you are under 35, you can also get the Young Traveller Grant, which covers part of the rent of your new home. This grant is available to all private-sector employees under 35."
+
+- What the portal says (section §2): 
+"Who for? Young people under 30 in an apprenticeship or vocational training."
+"Conditions: be enrolled in a training centre or have an ongoing apprenticeship contract;
+rent a home near the place of training or the host company."
+
+- How I found out: I asked the AI to go through the official portal and quote the answer to the same questions answered in ai_answer.txt and then compared everything.
+
+
+**MISTAKE 2**
+
+- What the AI says: 
+"With two dependent children, you can claim the Large Family Bonus, which refunds part of your moving costs. It is paid to families from two dependent children. You must apply within 6 months of the move."
+
+- What the portal says (section §3):
+"Who for? Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)."
+"Conditions: the move takes place between the 4th month of pregnancy and the youngest child's 2nd birthday;
+the application is made within 6 months of the move;
+subject to income conditions."
+
+- How I found out: I asked the AI to go through the official portal and quote the answer to the same questions answered in ai_answer.txt and then compared everything.
+
+
+**MISTAKE 3**
+
+- What the AI says:
+"For the past two years, families moving for work have been entitled to a Family Mobility tax credit equal to 25% of moving costs, capped at €2,000. Simply declare the amount of your costs in box 7MF of your galactic tax return."
+
+- What the portal says (section §_):
+The portal doesn't include a section called "Family Mobility" tax credit", the AI made it up.
+
+- How I found out: I asked the AI to go through the official portal and quote the answer to the same questions answered in ai_answer.txt and then compared everything.
